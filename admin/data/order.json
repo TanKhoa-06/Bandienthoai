@@ -1,0 +1,30 @@
+[
+  {
+    "id": "DH001",
+    "customer": "Nguyễn Văn A",
+    "date": "2025-10-18",
+    "status": "Mới đặt",
+    "total": "17.000.000"
+  },
+  {
+    "id": "DH002",
+    "customer": "Trần Thị B",
+    "date": "2025-10-30",
+    "status": "Đã xác nhận",
+    "total": "22.000.000"
+  },
+  {
+    "id": "DH003",
+    "customer": "Lê Minh C",
+    "date": "2025-11-01",
+    "status": "Đã giao",
+    "total": "32.000.000"
+  },
+  {
+    "id": "DH004",
+    "customer": "Phạm Hữu D",
+    "date": "2025-11-02",
+    "status": "Đã hủy",
+    "total": "8.000.000"
+  }
+]

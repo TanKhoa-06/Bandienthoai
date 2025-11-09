@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/1147679ae7.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./css/manage.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Quản lý đơn hàng</h2>
+        <label>
+            Từ ngày
+            <input type="date" id="fromDate">
+            đến ngày
+            <input type="date" id="toDate">
+        </label>
+        <button id="search">
+            <i class="fa fa-search"></i> Lọc
+        </button>
+        <select id="all">
+    <option value="">--Tất cả--</option>
+    <option value="Mới đặt">Mới đặt</option>
+    <option value="Đã xác nhận">Đã xác nhận</option>
+    <option value="Đang giao">Đang giao</option>
+    <option value="Đã giao">Đã giao</option>
+    <option value="Đã hủy">Đã hủy</option>
+        </select>
+        <table id="order">
+            <thead>
+                <tr>
+                    <th>Mã đơn</th>
+                    <th>Khách hàng</th>
+                    <th>Ngày đặt</th>
+                    <th>Tình trạng</th>
+                    <th>Tổng tiền</th>
+                    <th>Chi tiết</th>
+                </tr>
+            </thead>
+            <tbody id="order-table-body"></tbody>
+        </table>
+    </div>
+    <script src="./js/manage.js"></script>
+</body>
+</html>
